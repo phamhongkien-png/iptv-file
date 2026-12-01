@@ -145,22 +145,198 @@ https://drive.usercontent.google.com/download?id=1-ML_Z9WNbrIhOHkPLsLaj_dcDUnsJM
 
 
 # ==================== ONLINE ====================#
-#EXTINF:-1 tvg-id="PLAYBOY" tvg-name="FASHION TV" tvg-logo="https://raw.githubusercontent.com/phamhongkien-png/iptv-file/main/sexy.png" group-title=" ONLINE TIVI ",PLAYBOY
-https://epg.pw/stream/8e6610e5d455dee47a8885cf7806e59859bf8484069be8dc6fe9d678e3670333.m3u8
-#EXTINF:-1 tvg-id="ADULT002" tvg-name="Playboy (+18) | HD" tvg-logo="https://raw.githubusercontent.com/phamhongkien-png/iptv-file/main/sexy.png" group-title=" ONLINE TIVI ",Playboy (+18) | HD
-https://edge3.prepro.cvattv.com.ar/live/vod/Playboy/SA_Live_WebVTT_FTA/Playboy.m3u8
-#EXTINF:-1 tvg-id="ADULT003" tvg-name="VENUS - USA (+18) | HD" tvg-logo="https://raw.githubusercontent.com/phamhongkien-png/iptv-file/main/sexy.png" group-title=" ONLINE TIVI ",VENUS - USA (+18) | HD
-https://edge4-sl.cvattv.com.ar/live/c6eds/Venus/SA_SAGEMCOM/Venus.m3u8
-#EXTINF:-1 tvg-id="ADULT004" tvg-name="A3BIKINI - USA (+18) | HD" tvg-logo="https://raw.githubusercontent.com/phamhongkien-png/iptv-file/main/sexy.png" group-title=" ONLINE TIVI ",A3BIKINI - USA (+18) | HD
-https://vcnbikininetwork.teleosmedia.com/stream/bikininetwork/a3bikini/seglist_720p.m3u8
-#EXTINF:-1 tvg-id="ADULT005" tvg-name="FASHION TV MIDNIGHT SECRETS - USA (+18) | HD" tvg-logo="https://raw.githubusercontent.com/phamhongkien-png/iptv-file/main/sexy.png" group-title=" ONLINE TIVI ",FASHION TV MIDNIGHT SECRETS - USA (+18) | HD
-https://fash1043.cloudycdn.services/slive/ftv_midnite_secrets_adaptive.smil/chunklist_b1300000_t64MzYwcA==.m3u8
-#EXTINF:-1 tvg-id="ADULT006" tvg-name="FASHION TV - USA (+18) | HD" tvg-logo="https://raw.githubusercontent.com/phamhongkien-png/iptv-file/main/sexy.png" group-title=" ONLINE TIVI ",FASHION TV - USA (+18) | HD
-https://fash1043.cloudycdn.services/slive/ftv_ftv_midnite_k1y_27049_midnite_secr_108_hls.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ADULT007" tvg-name="MIAMI TV - USA (+18) | HD" tvg-logo="https://raw.githubusercontent.com/phamhongkien-png/iptv-file/main/sexy.png" group-title=" ONLINE TIVI ",MIAMI TV - USA (+18) | HD
-https://59ec5453559f0.streamlock.net/miamitv/smil:WEB/playlist.m3u8
 
-
+#EXTINF:-1 tvg-id="Кино 18+ International" tvg-name="Кино 18+ International" tvg-logo="https://epg.112114.xyz/logo/КИНО18+INTERNATIONAL.png" group-title="🦢 Phim",Кино 18+
+https://v2.catcast.tv/content/40381/index.m3u8#http://line.hello-ott.xyz/jCp4YyMfXc/nowo2O4ogJ/1451481
+#EXTINF:-1 tvg-id="PassionXXX" tvg-name="PassionXXX" tvg-logo="https://epg.112114.xyz/logo/PASSIONXXX.png" group-title="🦢 Phim",PassionXXX
+https://5f22d76e220e1.streamlock.net/canale9/canale9/playlist.m3u8
+#EXTINF:-1 tvg-name="DTB Sexy Entertainment" group-title="🦢 Phim" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/239_sexyenterme.png",DTB Sexy Entertainment
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-rvariety-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-name="Pigoo" group-title="🦢 Phim" tvg-logo="https://www.lyngsat.com/logo/tv/pp/pigoo-jp.png",DTB Pigoo
+https://nl.utako.moe/pigoo/index.m3u8
+#EXTINF:-1 tvg-name="MEN'S NECO" group-title="🦢 Phim" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/240_mensneco.png",MEN'S NECO
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-rchannelmensnecohlscmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="Pornbox:Penthouse" tvg-name="Pornbox:Penthouse" tvg-logo="https://epg.112114.xyz/logo/PornboxPenthouse.png" group-title="ot",Pornbox:Penthouse
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/19495
+#EXTINF:-1 tvg-id="XXX:BangBro" tvg-name="XXX:BangBro" tvg-logo="https://epg.112114.xyz/logo/XXX:BANGBRO.png" group-title="ot",BangBro
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/54230
+#EXTINF:-1 tvg-id="Bangbro Network (18)" tvg-name="Bangbro Network (18)" tvg-logo="https://epg.112114.xyz/logo/PORNBOX:bangbro.png" group-title="ot",PORNBOX:Bangbro
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/54184
+#EXTINF:-1 tvg-id="PORNBOX:Reality Kings" tvg-name="PORNBOX:Reality Kings" tvg-logo="https://epg.112114.xyz/logo/PORNBOX:RealityKings.png" group-title="ot",PORNBOX:Reality Kings
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/54182
+#EXTINF:-1 tvg-id="pornbox:lubed" tvg-name="pornbox:lubed" tvg-logo="https://epg.112114.xyz/logo/pornbox:lubed.png" group-title="ot",pornbox:lubed
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/19522
+#EXTINF:-1 tvg-id="pornbox:letsdoeit tvg-name="pornbox:letsdoeit" tvg-logo="https://epg.112114.xyz/logo/pornbox:letsdoeit.png" group-title="ot",pornbox:letsdoeit
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/54180
+#EXTINF:-1 tvg-id="Rouge TV" tvg-name="Rouge TV" tvg-logo="https://epg.112114.xyz/logo/ROUGETV.png" group-title="ot",Rouge TV
+http://event.vedge.infomaniak.com/livecast/event.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Miami TV Latin" tvg-name="Miami TV Latin" tvg-logo="https://epg.112114.xyz/logo/MIAMITVLATIN.png" group-title="ot",Miami TV Latin
+https://59ec5453559f0.streamlock.net/Latino/smil:WEB/chunklist.m3u8
+#EXTINF:-1 tvg-id="Miami TV Latin" tvg-name="Miami TV Latin" tvg-logo="https://epg.112114.xyz/logo/MIAMITVLATIN.png" group-title="ot",Miami TV Latin
+https://59ec5453559f0.streamlock.net/miamitv/smil:WEB/chunklist_w131582150_b1896000.m3u8
+#EXTINF:-1 tvg-id="Miami TV Sun Beach" tvg-name="Miami TV Sun Beach" tvg-logo="https://epg.112114.xyz/logo/MIAMITVSUNBEACH.png" group-title="ot",Miami TV SunBeach
+http://59ec5453559f0.streamlock.net:1935/Sunbeachtv/smil:WEB/chuklist.m3u8
+#EXTINF:-1 tvg-id="Miami TV Mexico" tvg-name="Miami TV Mexico" tvg-logo="https://epg.112114.xyz/logo/MIAMITV.png" group-title="ot",Miami TV Mexico
+https://59ec5453559f0.streamlock.net/mexicotv/smil:miamitvmexico/playlist.m3u8
+#EXTINF:-1 tvg-id="Miami TV JennyLive" tvg-name="Miami TV JennyLive tvg-logo="https://epg.112114.xyz/logo/MIAMITV.png" group-title="ot",Miami TV JennyLive
+http://59ec5453559f0.streamlock.net:1935/JennyLive/JennyLive/playlist.m3u8
+#EXTINF:-1 tvg-id="Кино 18+ International" tvg-name="Кино 18+ International" tvg-logo="https://epg.112114.xyz/logo/КИНО18+INTERNATIONAL.png" group-title="ot",Кино 18+
+https://v2.catcast.tv/content/40381/index.m3u8#http://line.hello-ott.xyz/jCp4YyMfXc/nowo2O4ogJ/1451481
+#EXTINF:-1 tvg-id="bangbros" tvg-name="bangbros" tvg-logo="https://epg.112114.xyz/logo/BANGBROS.png" group-title="ot",bangbros
+http://proxy.nr3.xyz:80/max289/991374465/51986
+#EXTINF:-1 tvg-id="sextural " tvg-name="sextural " tvg-logo="https://epg.112114.xyz/logo/SEXTURAL.png" group-title="ot",sextural 
+http://proxy.nr3.xyz:80/max289/991374465/51987
+#EXTINF:-1 tvg-id="ADULTO 04" tvg-name="ADULTO 04" tvg-logo="https://epg.112114.xyz/logo/ADULTO04.png" group-title="ot",ADULTO 04
+http://proxy.nr3.xyz:80/max289/991374465/51989
+#EXTINF:-1 tvg-id="Playboy" tvg-name="Playboy" tvg-logo="https://epg.112114.xyz/logo/PLAYBOY.png" group-title="ot",Playboy
+http://190.11.225.124:5000/live/playboy_hd/playlist.m3u8
+#EXTINF:-1 tvg-id="Playboy" tvg-name="Playboy" tvg-logo="https://epg.112114.xyz/logo/PLAYBOY.png" group-title="ot",Playboy
+http://sinalprivado.info:80/632035/GqGcFV4ntu/40000
+#EXTINF:-1 tvg-id="Playboy" tvg-name="Playboy" tvg-logo="https://epg.112114.xyz/logo/PLAYBOY.png" group-title="ot",Playboy
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/19484
+#EXTINF:-1 tvg-id="Playboy Plus" tvg-name="Playboy Plus" tvg-logo="https://epg.112114.xyz/logo/PLAYBOYPLUS.png" group-title="ot",Playboy Plus
+http://rhsbjv7k.tvclub.xyz/iptv/HBHPK9FK755LG3/6242/manifest.m3u8
+#EXTINF:-1 tvg-id="Eropulse TV" tvg-name="Eropulse TV" tvg-logo="https://epg.112114.xyz/logo/EROPULSETV.png" group-title="ot",Eropulse TV
+http://api.alpaca.t62a.com/hls/9108/stream0.m3u8
+#EXTINF:-1 tvg-id="Erox HD" tvg-name="Erox HD" tvg-logo="https://epg.112114.xyz/logo/EROX.png" group-title="ot",Erox HD
+http://88.212.7.11/live/test_erox_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="Erox HD" tvg-name="Erox HD" tvg-logo="https://epg.112114.xyz/logo/EROX.png" group-title="ot",Erox HD
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/19529
+#EXTINF:-1 tvg-id="Eroxxx HD" tvg-name="Eroxxx HD" tvg-logo="https://epg.112114.xyz/logo/EROX.png" group-title="ot",Eroxxx HD
+http://88.212.7.11/live/test_eroxxx_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="Eroxxx HD" tvg-name="Eroxxx HD" tvg-logo="https://epg.112114.xyz/logo/EROX.png" group-title="ot",Eroxxx HD
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/24225
+#EXTINF:-1 tvg-id="Eroxxx HD" tvg-name="Eroxxx HD" tvg-logo="https://epg.112114.xyz/logo/EROX.png" group-title="ot",Eroxxx HD
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/19520
+#EXTINF:-1 tvg-id="Leo HD" tvg-name="Leo HD" tvg-logo="https://epg.112114.xyz/logo/LEO.png" group-title="ot",Leo HD
+http://88.212.7.11/live/test_leo_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="Reality Kings" tvg-name="Reality Kings" tvg-logo="https://epg.112114.xyz/logo/REALITYKINGS.png" group-title="ot",Reality Kings
+http://88.212.7.11/live/test_realitykings_sd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="Reality Kings" tvg-name="Reality Kings" tvg-logo="https://epg.112114.xyz/logo/REALITYKINGS.png" group-title="ot",Reality Kings
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/19480
+#EXTINF:-1 tvg-id="Jenny For You" tvg-name="Jenny For You" tvg-logo="https://epg.112114.xyz/logo/JENNYFORYOU.png" group-title="ot",Jenny For You
+https://59ec5453559f0.streamlock.net/JennyForYou/smil:WEB3131/playlist.m3u8
+#EXTINF:-1 tvg-id="PassionXXX" tvg-name="PassionXXX" tvg-logo="https://epg.112114.xyz/logo/PASSIONXXX.png" group-title="ot",PassionXXX
+https://5f22d76e220e1.streamlock.net/canale9/canale9/playlist.m3u8
+#EXTINF:-1 tvg-id="Bang Bros HD" tvg-name="Bang Bros HD" tvg-logo="https://epg.112114.xyz/logo/BANGBROS.png" group-title="ot",Bang Bros car
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/19508
+#EXTINF:-1 tvg-id="XXX : BAWWHITEMEAT" tvg-name="XXX : BAWWHITEMEAT" tvg-logo="https://epg.112114.xyz/logo/XXX:BAWWHITEMEAT.png" group-title="ot",BAWWHITEMEAT
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/19511
+#EXTINF:-1 tvg-id="Z" tvg-name="Z" tvg-logo="https://epg.112114.xyz/logo/Z.png" group-title="ot",Redlight
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/19479
+#EXTINF:-1 tvg-id="Z" tvg-name="Z" tvg-logo="https://epg.112114.xyz/logo/Z.png" group-title="ot",brazzers
+http://proxy.nr3.xyz:80/max289/991374465/51988
+#EXTINF:-1 tvg-id="Z" tvg-name="Z" tvg-logo="https://epg.112114.xyz/logo/Z.png" group-title="ot",brazzers
+http://proxy.nr3.xyz:80/max289/991374465/51995
+#EXTINF:-1 tvg-id="Z" tvg-name="Z" tvg-logo="https://epg.112114.xyz/logo/Z.png" group-title="ot",BRAZZERS Europa
+http://88.212.7.11/live/test_brazzers_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="Z" tvg-name="Z" tvg-logo="https://epg.112114.xyz/logo/Z.png" group-title="ot",BRAZZERS Europa
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/19526
+#EXTINF:-1 tvg-id="Brazzers" tvg-name="Brazzers" tvg-logo="https://epg.112114.xyz/logo/Brazzers.png" group-title="ot",Brazzers Espanol 
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/93755
+#EXTINF:-1 tvg-id="BRAZZERS specialbox" tvg-name="BRAZZERS specialbox" tvg-logo="https://epg.112114.xyz/logo/XXX:PLAYBOYEUROPE(18).png" group-title="ot",BRAZZERS specialbox
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/19483
+#EXTINF:-1 tvg-id="DIGITALPLAYGROUND" tvg-name="DIGITALPLAYGROUND" tvg-logo="https://epg.112114.xyz/logo/XXX:VENUSTV.png" group-title="ot",DIGITALPLAYGROUND
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/19468
+#EXTINF:-1 tvg-id="Dorcel" tvg-name="Dorcel" tvg-logo="https://epg.112114.xyz/logo/DORCEL.png" group-title="ot",Dorcel
+http://88.212.7.11/live/test_dorcel_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="Dorcel" tvg-name="Dorcel" tvg-logo="https://epg.112114.xyz/logo/DORCEL.png" group-title="ot",Dorcel
+#EXTINF:-1 tvg-id="Dorcel" tvg-name="Dorcel" tvg-logo="https://epg.112114.xyz/logo/DORCEL.png" group-title="ot",Dorcel 2
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/19524
+#EXTINF:-1 tvg-id="Exxxotica HD" tvg-name="Exxxotica HD" tvg-logo="https://epg.112114.xyz/logo/EXXXOTICA.png" group-title="ot",Exxxotica
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/24226
+#EXTINF:-1 tvg-id="XXX : CUM 4K" tvg-name="XXX : CUM 4K" tvg-logo="https://epg.112114.xyz/logo/XXX:CUM4K.png" group-title="ot",CUM 4K
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/54181
+#EXTINF:-1 tvg-id="Extasy" tvg-name="Extasy" tvg-logo="https://epg.112114.xyz/logo/EXTASY.png" group-title="ot",Extasy
+http://88.212.7.11/live/test_extasy_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="Allblack X" tvg-name="Allblack X" tvg-logo="https://epg.112114.xyz/logo/Allblack X.png" group-title="ot",Allblack X
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/19518
+#EXTINF:-1 tvg-id="Hustler HD" tvg-name="Hustler HD" tvg-logo="https://epg.112114.xyz/logo/XXX:HUSTLERHD(18).png" group-title="ot",Hustler
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/19509
+#EXTINF:-1 tvg-id="Private HD" tvg-name="Private HD" tvg-logo="https://epg.112114.xyz/logo/XXX:PRIVATEHD(18).png" group-title="ot",Private
+http://epicboss.live:80/bjune@teksavvy.com/5193594414/19482
+#EXTINF:-1 tvg-id="SEXY HOT" tvg-name="SEXY HOT" tvg-logo="https://epg.112114.xyz/logo/SEXYHOT.png" group-title="ot",SEXY HOT
+http://sinalprivado.info:80/632035/GqGcFV4ntu/40003
+#EXTINF:-1 tvg-id="食奴尻" tvg-name="食奴尻" tvg-logo="https://epg.112114.xyz/logo/食奴尻.png" group-title="ot",食奴尻
+https://vip2.slbfsl.com/20230227/XuBpN6Pt/index.m3u8
+#EXTINF:-1 tvg-id="所有作品完成8小時" tvg-name="所有作品完成8小時" tvg-logo="https://epg.112114.xyz/logo/所有作品完成8小時.png" group-title="ot",所有作品完成8小時
+https://vip2.slbfsl.com/20230228/dVpWjPBq/index.m3u8
+#EXTINF:-1 tvg-id="学生デリ呼んだらボーイッシュだった件" tvg-name="学生デリ呼んだらボーイッシュだった件" tvg-logo="https://epg.112114.xyz/logo/学生デリ呼んだらボーイッシュだった件.png" group-title="ot",学生デリ呼んだらボーイッシュだった件
+https://vip2.slbfsl.com/20230302/bvBMDo6p/index.m3u8
+#EXTINF:-1 tvg-id="中に出すまで逃さない！1" tvg-name="中に出すまで逃さない！1" tvg-logo="https://epg.112114.xyz/logo/中に出すまで逃さない！1.png" group-title="ot",中に出すまで逃さない！1
+https://vip2.slbfsl.com/20230304/w3U5PLjp/index.m3u8
+#EXTINF:-1 tvg-id="-連哄帶騙終於初次登場！" tvg-name="-連哄帶騙終於初次登場！" tvg-logo="https://epg.112114.xyz/logo/連哄帶騙終於初次登場！.png" group-title="ot",-連哄帶騙終於初次登場！
+https://vip2.slbfsl.com/20230310/9l7sbVP4/index.m3u8
+#EXTINF:-1 tvg-id="-目隠し拘束されながら生ハメ中出しをも許容してしまう体たらく！" tvg-name="-目隠し拘束されながら生ハメ中出しをも許容してしまう体たらく！" tvg-logo="https://epg.112114.xyz/logo/目隠し拘束されながら生ハメ中出しをも許容してしまう体たらく！.png" group-title="ot",-目隠し拘束されながら生ハメ中出しをも許容してしまう体たらく！
+https://vip2.slbfsl.com/20230311/KtaFXY7a/index.m3u8
+#EXTINF:-1 tvg-id="CFNM 着衣の極意" tvg-name="CFNM 着衣の極意" tvg-logo="https://epg.112114.xyz/logo/CFNM着衣の極意.png" group-title="ot",CFNM 着衣の極意
+https://vip2.slbfsl.com/20230322/4x81IGGR/index.m3u8
+#EXTINF:-1 tvg-id="Mは目を開けますか" tvg-name="Mは目を開けますか" tvg-logo="https://epg.112114.xyz/logo/Mは目を開けますか.png" group-title="ot",Mは目を開けますか
+https://vip2.slbfsl.com/20230323/8YoiYdFt/index.m3u8
+#EXTINF:-1 tvg-id="NGR ―ナガサレ― 義弟に犯●れ初めての絶頂を知った嫁" tvg-name="NGR ―ナガサレ― 義弟に犯●れ初めての絶頂を知った嫁" tvg-logo="https://epg.112114.xyz/logo/NGR―ナガサレ―義弟に犯●れ初めての絶頂を知った嫁.png" group-title="ot",jul-763 NGR ―ナガサレ― 義弟に犯●れ初めての絶頂を知った嫁
+https://vip2.slbfsl.com/20230323/yGXNApUx/index.m3u8
+#EXTINF:-1 tvg-id="エアロビクサーのいやらしい誘惑ティア" tvg-name="エアロビクサーのいやらしい誘惑ティア" tvg-logo="https://epg.112114.xyz/logo/エアロビクサーのいやらしい誘惑ティア.png" group-title="ot",snis-057 エアロビクサーのいやらしい誘惑ティア
+https://vip2.slbfsl.com/20230324/Vt3UwscY/index.m3u8
+#EXTINF:-1 tvg-id="ケツの穴まで伸びきった剛毛マ○コをしつこいクンニとピストンで何度もイカせるSEX" tvg-name="ケツの穴まで伸びきった剛毛マ○コをしつこいクンニとピストンで何度もイカせるSEX" tvg-logo="https://epg.112114.xyz/logo/ケツの穴まで伸びきった剛毛マ○コをしつこいクンニとピストンで何度もイカせるSEX.png" group-title="ot",ケツの穴まで伸びきった剛毛マ○コをしつこいクンニとピストンで何度もイカせるSEX
+https://vip2.slbfsl.com/20230326/yiLaD7IQ/index.m3u8
+#EXTINF:-1 tvg-id="最高のオンナと見つめ合って何度も求め合った一泊二日温泉旅行1" tvg-name="最高のオンナと見つめ合って何度も求め合った一泊二日温泉旅行1" tvg-logo="https://epg.112114.xyz/logo/最高のオンナと見つめ合って何度も求め合った一泊二日温泉旅行1.png" group-title="ot",最高のオンナと見つめ合って何度も求め合った一泊二日温泉旅行1
+https://vip2.slbfsl.com/20230304/O0wVziZX/index.m3u8
+#EXTINF:-1 tvg-id="お釣り渡す時に手をぎゅっと握ってくれるコンビニ店員の子が" tvg-name="お釣り渡す時に手をぎゅっと握ってくれるコンビニ店員の子が" tvg-logo="https://epg.112114.xyz/logo/お釣り渡す時に手をぎゅっと握ってくれるコンビニ店員の子が.png" group-title="ot",お釣り渡す時に手をぎゅっと握ってくれるコンビニ店員の子が
+https://vip2.slbfsl.com/20230325/AijPBr8B/index.m3u8
+#EXTINF:-1 tvg-id="エロ過ぎる美尻に極上パイパンと気持ちよすぎてなんでもしちゃうエロ盛り沢山SEX" tvg-name="エロ過ぎる美尻に極上パイパンと気持ちよすぎてなんでもしちゃうエロ盛り沢山SEX" tvg-logo="https://epg.112114.xyz/logo/エロ過ぎる美尻に極上パイパンと気持ちよすぎてなんでもしちゃうエロ盛り沢山SEX.png" group-title="ot",エロ過ぎる美尻に極上パイパンと気持ちよすぎてなんでもしちゃうエロ盛り沢山SEX
+https://vip2.slbfsl.com/20230325/W6G432ez/index.m3u8
+#EXTINF:-1 tvg-id="これは永久保存版！" tvg-name="これは永久保存版！" tvg-logo="https://epg.112114.xyz/logo/これは永久保存版！.png" group-title="ot",これは永久保存版！
+https://vip2.slbfsl.com/20230327/B4CoUkSB/index.m3u8
+#EXTINF:-1 tvg-id="そらちゃんラストセックス＆童貞筆おろし" tvg-name="そらちゃんラストセックス＆童貞筆おろし" tvg-logo="https://epg.112114.xyz/logo/そらちゃんラストセックス＆童貞筆おろし.png" group-title="ot",そらちゃんラストセックス＆童貞筆おろし
+https://vip2.slbfsl.com/20230329/RSbj5ghn/index.m3u8
+#EXTINF:-1 tvg-id="ハメ撮り面接" tvg-name="ハメ撮り面接" tvg-logo="https://epg.112114.xyz/logo/ハメ撮り面接.png" group-title="ot",ハメ撮り面接
+https://vip2.slbfsl.com/20230330/zWEeijwb/index.m3u8
+#EXTINF:-1 tvg-id="愧疚的哥哥酒后强奸了妹妹！" tvg-name="愧疚的哥哥酒后强奸了妹妹！" tvg-logo="https://epg.112114.xyz/logo/愧疚的哥哥酒后强奸了妹妹！.png" group-title="ot",愧疚的哥哥酒后强奸了妹妹！
+https://vip1.slbfsl.com/20230108/elyKEKti/index.m3u8
+#EXTINF:-1 tvg-id="美丽善良的家政妇被迫沦为富家少爷的玩物！" tvg-name="美丽善良的家政妇被迫沦为富家少爷的玩物！" tvg-logo="https://epg.112114.xyz/logo/美丽善良的家政妇被迫沦为富家少爷的玩物！.png" group-title="ot",美丽善良的家政妇被迫沦为富家少爷的玩物！
+https://vip1.slbfsl.com/20230109/ufnXOXcE/index.m3u8
+#EXTINF:-1 tvg-id="XKG024讓我欲罷不能的小姨-椿芽" tvg-name="XKG024讓我欲罷不能的小姨-椿芽" tvg-logo="https://epg.112114.xyz/logo/XKG讓我欲罷不能的小姨椿芽.png" group-title="ot",XKG024讓我欲罷不能的小姨-椿芽
+https://vip2.slbfsl.com/20230125/nOSJUwW1/index.m3u8
+#EXTINF:-1 tvg-id="探花系列-约个高档外围打一炮" tvg-name="探花系列-约个高档外围打一炮" tvg-logo="https://epg.112114.xyz/logo/探花系列约个高档外围打一炮.png" group-title="ot",探花系列-约个高档外围打一炮
+https://vip2.slbfsl.com/20230407/JFICSrAn/index.m3u8
+#EXTINF:-1 tvg-id="JVID《情趣红娘自慰成癮》" tvg-name="JVID《情趣红娘自慰成癮》" tvg-logo="https://epg.112114.xyz/logo/JVID《情趣红娘自慰成癮》.png" group-title="ot",JVID《情趣红娘自慰成癮》
+https://vip1.slbfsl.com/20221214/pAVqCU4s/index.m3u8
+#EXTINF:-1 tvg-id="JIVD《安娜貝干》用純愛愛來打破詛咒part-2" tvg-name="JIVD《安娜貝干》用純愛愛來打破詛咒part-2" tvg-logo="https://epg.112114.xyz/logo/JIVD《安娜貝干》用純愛愛來打破詛咒PART2.png" group-title="ot",JIVD《安娜貝干》用純愛愛來打破詛咒part-2
+https://vip1.slbfsl.com/20221214/3639yVto/index.m3u8
+#EXTINF:-1 tvg-id="开操黑丝极品白虎鲍鱼！bb紧嫩又好操！" tvg-name="开操黑丝极品白虎鲍鱼！bb紧嫩又好操！" tvg-logo="https://epg.112114.xyz/logo/开操黑丝极品白虎鲍鱼！BB紧嫩又好操！.png" group-title="ot",开操黑丝极品白虎鲍鱼！bb紧嫩又好操！
+https://vip1.slbfsl.com/20230106/VweJ1E8U/index.m3u8
+#EXTINF:-1 tvg-id="妹妹分手了姐姐替补上了妹夫的床" tvg-name="妹妹分手了姐姐替补上了妹夫的床" tvg-logo="https://epg.112114.xyz/logo/妹妹分手了姐姐替补上了妹夫的床.png" group-title="ot",妹妹分手了姐姐替补上了妹夫的床
+https://vip1.slbfsl.com/20230111/JPilfmkl/index.m3u8
+#EXTINF:-1 tvg-id="白领OL下班后想冷靜一下" tvg-name="白领OL下班后想冷靜一下" tvg-logo="https://epg.112114.xyz/logo/白领OL下班后想冷靜一下.png" group-title="ot",白领OL下班后想冷靜一下
+https://vip2.slbfsl.com/20230126/w4rBjnbs/index.m3u8
+#EXTINF:-1 tvg-id="秘書美麗家畜俱樂部鋼棒目標情報落到了地上" tvg-name="秘書美麗家畜俱樂部鋼棒目標情報落到了地上" tvg-logo="https://epg.112114.xyz/logo/秘書美麗家畜俱樂部鋼棒目標情報落到了地上.png" group-title="ot",秘書美麗家畜俱樂部鋼棒目標情報落到了地上
+https://vip2.slbfsl.com/20230421/b7VDouA4/index.m3u8
+#EXTINF:-1 tvg-id="JVID【孟若羽】《极乐按摩湿》屁眼不可以掰开！" tvg-name="JVID【孟若羽】《极乐按摩湿》屁眼不可以掰开！" tvg-logo="https://epg.112114.xyz/logo/JVID【孟若羽】《极乐按摩湿》屁眼不可以掰开！.png" group-title="ot",JVID【孟若羽】《极乐按摩湿》屁眼不可以掰开！
+https://vip1.slbfsl.com/20221214/WsjyDepT/index.m3u8
+#EXTINF:-1 tvg-id="紧臀裙妹子骑在身上调情 ~害我忍不住的帮她扣逼 再抱起来用力操！" tvg-name="紧臀裙妹子骑在身上调情 ~害我忍不住的帮她扣逼 再抱起来用力操！" tvg-logo="https://epg.112114.xyz/logo/紧臀裙妹子骑在身上调情~害我忍不住的帮她扣逼再抱起来用力操！.png" group-title="ot",紧臀裙妹子骑在身上调情 ~害我忍不住的帮她扣逼 再抱起来用力操！
+https://vip1.slbfsl.com/20230103/jaRPxyvI/index.m3u8
+#EXTINF:-1 tvg-id="来自房东偷窥的爱《桃依依》" tvg-name="来自房东偷窥的爱《桃依依》" tvg-logo="https://epg.112114.xyz/logo/来自房东偷窥的爱《桃依依》.png" group-title="ot",来自房东偷窥的爱《桃依依》
+https://vip1.slbfsl.com/20230108/PVX7NQ3g/index.m3u8
+#EXTINF:-1 tvg-id="旅馆偷拍身材很棒的大奶炮友" tvg-name="旅馆偷拍身材很棒的大奶炮友" tvg-logo="https://epg.112114.xyz/logo/旅馆偷拍身材很棒的大奶炮友.png" group-title="ot",旅馆偷拍身材很棒的大奶炮友
+https://vip1.slbfsl.com/20230109/nTaSwVrl/index.m3u8
+#EXTINF:-1 tvg-id="TMY0026周末宅家插妹妹" tvg-name="TMY0026周末宅家插妹妹" tvg-logo="https://epg.112114.xyz/logo/TMY周末宅家插妹妹.png" group-title="ot",TMY0026周末宅家插妹妹
+https://vip2.slbfsl.com/20230116/PQbDrctt/index.m3u8
+#EXTINF:-1 tvg-id="JD074  美麗的繼母" tvg-name="JD074  美麗的繼母" tvg-logo="https://epg.112114.xyz/logo/JD美麗的繼母.png" group-title="ot",JD074  美麗的繼母
+https://vip2.slbfsl.com/20230119/s0ZdlzPY/index.m3u8
+#EXTINF:-1 tvg-id="Momo的异形玩具1 初次蜜穴扩张(下)" tvg-name="Momo的异形玩具1 初次蜜穴扩张(下)" tvg-logo="https://epg.112114.xyz/logo/MOMO的异形玩具1初次蜜穴扩张(下).png" group-title="ot",Momo的异形玩具1 初次蜜穴扩张(下)
+https://vip2.slbfsl.com/20230121/EqA9ns27/index.m3u8
+#EXTINF:-1 tvg-id="爱丝袜的Vivian姐_最新小护士情趣打闹，骑乘叫床声妖艳又有一丝清纯！" tvg-name="爱丝袜的Vivian姐_最新小护士情趣打闹，骑乘叫床声妖艳又有一丝清纯！" tvg-logo="https://epg.112114.xyz/logo/爱丝袜的VIVIAN姐_最新小护士情趣打闹，骑乘叫床声妖艳又有一丝清纯！.png" group-title="ot",爱丝袜的Vivian姐_最新小护士情趣打闹，骑乘叫床声妖艳又有一丝清纯！
+https://vip2.slbfsl.com/20230125/2RMUrxul/index.m3u8
+#EXTINF:-1 tvg-id="XKTC013下海援交日記之墮落的網紅" tvg-name="XKTC013下海援交日記之墮落的網紅" tvg-logo="https://epg.112114.xyz/logo/XKTC下海援交日記之墮落的網紅.png" group-title="ot",XKTC013下海援交日記之墮落的網紅
+https://vip2.slbfsl.com/20230125/eIo8P4fC/index.m3u8
+#EXTINF:-1 tvg-id="超美网红模特自慰了解一下？" tvg-name="超美网红模特自慰了解一下？" tvg-logo="https://epg.112114.xyz/logo/超美网红模特自慰了解一下？.png" group-title="ot",超美网红模特自慰了解一下？
+https://vip2.slbfsl.com/20230128/m7SxYkn9/index.m3u8
+#EXTINF:-1 tvg-id="刚认识的极品空姐约到酒店交欢" tvg-name="刚认识的极品空姐约到酒店交欢" tvg-logo="https://epg.112114.xyz/logo/刚认识的极品空姐约到酒店交欢.png" group-title="ot",刚认识的极品空姐约到酒店交欢
+https://vip2.slbfsl.com/20230130/PRiVebRB/index.m3u8
+#EXTINF:-1 tvg-id="极品车模身材超好，逼还很紧真爽" tvg-name="极品车模身材超好，逼还很紧真爽" tvg-logo="https://epg.112114.xyz/logo/极品车模身材超好，逼还很紧真爽.png" group-title="ot",极品车模身材超好，逼还很紧真爽
+https://vip2.slbfsl.com/20230202/0grsyEA2/index.m3u8
+#EXTINF:-1 tvg-id="前後反差淫亂露臉騷婊" tvg-name="前後反差淫亂露臉騷婊" tvg-logo="https://epg.112114.xyz/logo/前後反差淫亂露臉騷婊.png" group-title="ot",前後反差淫亂露臉騷婊
+https://2.ddyunbo.com/20190923/WebyDiop/index.m3u8
 
 
 
