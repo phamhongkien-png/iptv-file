@@ -2201,8 +2201,10 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99991627/hls/billi.m3u8?ads.xumo_chan
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://181.78.197.59:8000/play/a07z/index.m3u8
 
-
-# ==================== ÂM NHẠC ==================#
+# ====================  ÂM NHẠC ==================#
+#EXTINF:-1 tvg-id="MUSIC01" tvg-name="♬Nhạc 01" tvg-logo="https://cdn.creativefabrica.com/2022/02/14/cinema-logo-design-templates-vector-Graphics-25185506-1-1-580x386.png" group-title="🌸Âm Nhạc🌸",Hotel California-The Eagles
+https://drive.usercontent.google.com/download?id=1MSr-mmxJxywHBuXQmMBLsjFt8fq4swzn&export=view&authuser=0&confirm=t&uuid=1698f3ff-b4f1-494f-ba45-be9c0e0fbe4a&at=AMrWOn3vWUQSFxTQl-3fVXC7NtkW%3A1796371396281
+# ==================== VIDEO ÂM NHẠC ==================#
 
 #EXTINF:-1 tvg-id="MUSIC01" tvg-name="♬Nhạc 01" tvg-logo="https://cdn.creativefabrica.com/2022/02/14/cinema-logo-design-templates-vector-Graphics-25185506-1-1-580x386.png" group-title="💋 Âm Nhạc🔥",Bài Hát 01
 https://drive.usercontent.google.com/download?id=126k76MKN0USkDXHgPF44l2u7vrxbrEpN&export=view&authuser=0&confirm=t&uuid=7a4aff25-1c94-4621-abd5-0806e46b839d&at=AMrWOn3cTYzSxfmMmauctEB7wLHt%3A1790351971066
@@ -2257,7 +2259,6 @@ https://drive.usercontent.google.com/download?id=1JGl9tMC60zxmHN7ekDnSG889XqnT4g
 
 #EXTINF:-1 tvg-id="MUSIC13" tvg-name="♬Nhạc 13" tvg-logo="https://cdn.creativefabrica.com/2022/02/14/cinema-logo-design-templates-vector-Graphics-25185506-1-1-580x386.png" group-title="💋 Âm Nhạc🔥",Bài Hát 18
 https://drive.usercontent.google.com/download?id=1JGl9tMC60zxmHN7ekDnSG889XqnT4gzO&export=view&authuser=0&confirm=t&uuid=9cc2b418-5ef1-459c-8564-0392f7d899b3&at=AMrWOn15D9cgj1_WrvK1fv8F-Fe-%3A1790517817825
-
 
 #EXTINF:-1 tvg-id="MUSIC13" tvg-name="♬Nhạc 19" tvg-logo="https://cdn.creativefabrica.com/2022/02/14/cinema-logo-design-templates-vector-Graphics-25185506-1-1-580x386.png" group-title="💋 Âm Nhạc🔥",Bài Hát 19
 https://drive.usercontent.google.com/download?id=1XXbajrPJYlN7oFib0RcWJdh_uECpavpp&export=view&authuser=0&confirm=t&uuid=c3b23d12-8655-400d-afe1-0e5b2ac5ef1d&at=AMrWOn2ye7osYPtET5tUufYotJaR%3A1790832171446
