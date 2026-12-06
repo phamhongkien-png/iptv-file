@@ -1,10 +1,5 @@
 #EXTM3U
 
-# ====================  ÂM NHẠC ==================#
-#EXTINF:-1 tvg-id="MUSIC01" tvg-name="♬Nhạc 01" tvg-logo="https://github.com/phamhongkien-png/iptv-file/blob/main/music.png" group-title="🌸Âm Nhạc🌸",Hotel California-The Eagles
-https://drive.usercontent.google.com/download?id=1MSr-mmxJxywHBuXQmMBLsjFt8fq4swzn&export=download&authuser=0&confirm=t&uuid=fdce724b-18e2-4ccb-be74-0a6188b8ac4f&at=AMrWOn1BkXiIcsT4wz-Kp-hgUkqt%3A1796374353074
-
-# ====================  In The Box ==================#
 #EXTINF:-1 tvg-id="hbo" group-title="📦 In The Box" tvg-logo="https://freem3u.xyz/static/images/global/hbo.png", HBO
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
